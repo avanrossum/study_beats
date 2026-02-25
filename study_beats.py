@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
-Suno Prompt Generator — Experimental electronic music style cues
-Generates diverse, weighted, non-repetitive prompts for Suno AI music generation.
+study_beats — Experimental electronic music prompt generator
+Generates diverse, weighted, non-repetitive prompts for AI music generation (Suno, etc).
 
 Each run produces a unique combination. Designed for variety-seeking ADHD brains
 who want fresh background tracks for creative work sessions.
 
 Usage:
-    python suno_prompt_generator.py          # single prompt
-    python suno_prompt_generator.py 5        # generate 5 prompts
-    python suno_prompt_generator.py 5 --md   # 5 prompts, markdown formatted
+    python study_beats.py          # single prompt
+    python study_beats.py 5        # generate 5 prompts
+    python study_beats.py 5 --md   # 5 prompts, markdown formatted
 """
 
 import random
